@@ -1,4 +1,4 @@
-# License
+# ISC License
 
 Copyright 2023 Sebastian M.
 

@@ -4,7 +4,7 @@ Welcome to the documentation for the Toxicity Analyzer package. This package all
 
 ## Table of Contents
 
-- [Installation](Installation.md)
+- [Installation](Installation)
 - [Usage Examples](UsageExamples.md)
 - [API Reference](APIReference.md)
 - [Error Handling](ErrorHandling.md)

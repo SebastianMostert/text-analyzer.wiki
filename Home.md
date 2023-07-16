@@ -5,11 +5,11 @@ Welcome to the documentation for the Toxicity Analyzer package. This package all
 ## Table of Contents
 
 - [Installation](Installation)
-- [Usage Examples](UsageExamples)
-- [API Reference](APIReference)
-- [Error Handling](ErrorHandling)
+- [Usage Examples](Usage Examples)
+- [API Reference](API Reference)
+- [Error Handling](Error Handling)
 - [License](License)
-- [Contribution Guidelines](ContributionGuidelines)
+- [Contribution Guidelines](Contribution Guidelines)
 - [FAQ](FAQ)
 - [Resources](Resources)
-- [Related Projects](RelatedProjects)
+- [Related Projects](Related Projects)
